@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Rượu nhấp trên môi - Đôi lời tâm sự</title>
+<meta name="claude:search" content="Bộ bốc câu hỏi tâm sự, tâm lý và quan điểm sống cho nhóm bạn khi uống cocktail. Bấm nút để ra ngẫu nhiên một trong 118 câu tiếng Việt, không lặp lại, lọc theo bốn chủ đề: tình yêu, sự nghiệp, thử thách khí vận, ước nguyện năm mới. Mèo trắng đội sừng dê cầm ly cocktail, ôm ly nước đỏ lớn giữa trời sao xanh, có hoa đào, đèn lồng, bánh chưng, lì xì và đếm ngày đến Tết; rượu cạn dần và mèo ngủ khi hết câu. Deep talk cards, conversation starters, cute cat, năm Đinh Mùi 2027.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1b2c74;--deep:#111d52;--rim:#f3f6ff;--ink:#ffffff;--red:#d62f4c;--pink:#ffc9d3;--navy:#141f55}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);position:relative;color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;min-height:44px;border:0;background:none;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2,h3,#q,#go{font-family:"Baloo 2","Be Vietnam Pro",system-ui,sans-serif}
+h1,h2{font-weight:800;line-height:1.15;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#sky{position:absolute;inset:0;height:100svh;min-height:760px;overflow:hidden;background:linear-gradient(118deg,#1b2c74 22%,#33509f 42%,#5a6fc0 50%,#33509f 58%,#1b2c74 80%);z-index:-1}
+#sky::after{content:"";position:absolute;inset:auto 0 0;height:160px;background:linear-gradient(#1b2c7400,#1b2c74)}
+#sky svg{width:100%;height:100%}
+body{isolation:isolate}
+main{min-height:100svh;max-width:560px;margin:auto;padding:16px 16px 18px;display:flex;flex-direction:column;gap:12px}
+header{text-align:center}h1{font-size:clamp(26px,7.6vw,34px);line-height:1.1}h1 span{display:inline-block}header p{margin:4px 0 0;font-size:16px;color:var(--pink)}
+#cats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+#cats button{padding:0 15px;border-radius:22px;background:var(--deep);font-size:15px}
+#cats [aria-pressed=true]{background:var(--pink);color:var(--navy);font-weight:600}
+#stage{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;max-height:640px}
+#cat1,#paws{width:min(76%,290px);display:block;overflow:visible}
+#cat1{cursor:pointer}
+#paws{position:absolute;top:0;z-index:2;pointer-events:none}
+#glass{position:relative;z-index:1;flex:1;width:100%;min-height:290px;margin-top:-26px;padding:0;border:4px solid var(--rim);border-radius:18px 18px 64px 64px;background:#2a3f91;overflow:hidden;display:block}
+#liq{position:absolute;inset:auto 0 0;height:88%;background:linear-gradient(#d8344f,#a81d41);border-top:6px solid #ff9fb0;transition:height .6s}
+.fish{position:absolute;width:92px;fill:#ffffff24}
+#base{position:absolute;inset:auto 0 0;height:32px;background:var(--rim);color:#a81d41;font-size:14px;font-weight:700;line-height:30px;text-align:center}
+#txt{position:absolute;inset:34px 22px 40px;display:flex;flex-direction:column;justify-content:center;gap:8px;text-align:center}
+#cat{font-size:15px;font-weight:600;color:#ffdbe2}
+#q{font-size:clamp(23px,6.4vw,33px);line-height:1.25;font-weight:700;text-wrap:balance}
+#q.long{font-size:clamp(20px,5.4vw,28px)}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.arc{fill:none;stroke:var(--navy);stroke-width:6;stroke-linecap:round;display:none}
+.joy .open,.sleep .open{display:none}.joy .up,.sleep:not(.joy) .down{display:block}
+#kit{transform-box:fill-box;transform-origin:50% 100%}.joy #kit{animation:hop .5s}
+#toast{transform-box:fill-box;transform-origin:50% 100%}.joy #toast{animation:cheer 1s}
+@keyframes cheer{30%,65%{transform:translateY(-16px) rotate(-9deg)}48%{transform:translateY(-16px) rotate(5deg)}}
+.sleep #sip{display:none}
+#lan{transform-box:fill-box;transform-origin:50% 0;animation:sway 4s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.pt{position:absolute;top:-24px;width:13px;height:11px;border-radius:80% 10% 80% 30%;background:#ff9fb4;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(70px,880px) rotate(540deg)}}
+#sky .big{display:none;position:absolute;top:0;left:0;width:210px;height:auto}
+@media(min-width:700px){#sky .big{display:block}#sky .big+.big{left:auto;right:0;transform:scaleX(-1)}#twig{display:none}}
+#go{display:flex;align-items:center;justify-content:center;gap:12px}#go svg{width:27px;transform:rotate(-8deg)}
+@keyframes hop{35%{transform:translateY(-12px) rotate(-3deg)}70%{transform:translateY(2px) rotate(2deg)}}
+#go{background:var(--pink);color:var(--navy);font-weight:800;font-size:21px;min-height:58px;border-radius:30px}
+#go:active{transform:scale(.98)}
+.row{display:flex;justify-content:space-between;align-items:center;font-size:15px}
+.row button{padding:0 10px;text-decoration:underline;text-underline-offset:4px}
+.row button:disabled{opacity:.5;cursor:default}
+.tip{margin:0;text-align:center;font-size:15px;color:#dfe6ff}
+</style>
+<div id="sky" aria-hidden="true"><svg id="stars"></svg>
+<svg class="big" viewBox="-66 -14 120 96"><use href="#tw"/></svg><svg class="big" viewBox="-66 -14 120 96"><use href="#tw"/></svg><div id="petals"></div></div>
+<main>
+<header><h1><span>Rượu nhấp trên môi -</span> <span>Đôi lời tâm sự</span></h1><p>Vui vẻ trước thềm năm mới</p></header>
+<div id="cats" role="group" aria-label="Chủ đề"></div>
+<div id="stage">
+<svg id="cat1" viewBox="0 0 320 184" aria-hidden="true">
+<defs><clipPath id="hc"><path id="hd" d="M160 48C222 48 262 80 262 126C262 172 218 196 160 196C102 196 58 172 58 126C58 80 98 48 160 48Z"/></clipPath>
+<g id="fl"><g fill="#ff8fa9"><circle cy="-7" r="6"/><circle cx="6.7" cy="-2.2" r="6"/><circle cx="4.1" cy="5.7" r="6"/><circle cx="-4.1" cy="5.7" r="6"/><circle cx="-6.7" cy="-2.2" r="6"/></g><circle r="5" fill="#ffd3dc"/><circle r="2.4" fill="#d62f4c"/></g>
+<g id="tw"><path d="M-72 6C-44 4-28 22 2 24 18 25 28 34 40 32M-36 11C-28 28-22 40-4 56M-16 22C-4 14 4 6 12-2" fill="none" stroke="#7a4a4f" stroke-width="5" stroke-linecap="round"/><use href="#fl" x="-44" y="4"/><use href="#fl" x="-24" y="36"/><use href="#fl" x="-12" y="16"/><use href="#fl" x="14" y="26"/><use href="#fl" x="-2" y="58"/><g fill="#ffb3c4"><circle cx="13" cy="-3" r="5"/><circle cx="41" cy="32" r="5"/><circle cx="-14" cy="50" r="4"/></g><path d="M-34 24q-12 0-14 10 12 0 14-10zM0 10q10 2 12 12-12-2-12-12z" fill="#7fc274"/></g></defs>
+<use id="twig" href="#tw"/>
+<g id="lan"><path d="M322-14V6M322 56V84" stroke="#ffe08a" stroke-width="3"/><path d="M316 62v18M328 62v18" stroke="#ffe08a" stroke-width="2.5"/><ellipse cx="322" cy="31" rx="27" ry="23" fill="#e5344f"/><path d="M322 8C296 18 296 44 322 54C348 44 348 18 322 8ZM322 8V54" fill="none" stroke="#ff8b9c" stroke-width="2.5"/><rect x="310" y="4" width="24" height="7" rx="3" fill="#ffe08a"/><rect x="310" y="51" width="24" height="7" rx="3" fill="#ffe08a"/></g>
+<g><rect x="-42" y="94" width="66" height="62" rx="9" fill="#2f8a4e"/><path d="M-42 134H24V147Q24 156 15 156H-33Q-42 156-42 147Z" fill="#23703d"/><path d="M-42 108 24 100M-42 122 24 126" stroke="#58ad6d" stroke-width="2.5"/><path d="M-20 94V156M2 94V156M-42 114H24M-42 136H24" stroke="#ffe7b8" stroke-width="3.5"/></g>
+<g><g transform="rotate(9 328 130)"><rect x="308" y="98" width="38" height="58" rx="5" fill="#b81f40"/></g><g id="env"><rect x="294" y="98" width="40" height="58" rx="5" fill="#e5344f"/><path d="M294 103Q294 98 299 98H329Q334 98 334 103L314 120Z" fill="#ff6d82"/><circle cx="314" cy="121" r="9" fill="#ffe08a"/><path d="M314 115v12M308 121h12" stroke="#d62f4c" stroke-width="2.5"/><path d="M302 146h24" stroke="#ffe08a" stroke-width="3" stroke-linecap="round"/></g></g>
+<g id="kit">
+<path d="M66 104 62 30Q63 16 77 22L134 58Z" fill="#fff"/><path d="M78 84 76 42 110 62Z" fill="#ff9fb0"/>
+<path d="M254 104 258 30Q257 16 243 22L186 58Z" fill="#ff8b9c"/><path d="M242 84 244 42 210 62Z" fill="#d62f4c"/>
+<use href="#hd" fill="#fff"/>
+<g clip-path="url(#hc)"><path d="M184 40C186 78 206 100 270 104V40Z" fill="#ff8b9c"/><path d="M58 150C90 186 220 190 264 140V200H58Z" fill="#dbe3fb"/></g>
+<g id="horn"><path d="M122 60C122 36 116 20 98 8C128 4 150 26 150 56Z" fill="#ffe7c4"/><path d="M121 44 145 34M116 28 135 17" stroke="#d9a779" stroke-width="4" stroke-linecap="round"/></g><use href="#horn" transform="matrix(-1 0 0 1 320 0)"/>
+<path d="M92 72Q160 38 228 72" fill="none" stroke="#d62f4c" stroke-width="11" stroke-linecap="round"/>
+<path d="M160 45l4 8 9 1-6 7 1 9-8-4-8 4 1-9-6-7 9-1z" fill="#ffe7c4"/>
+<g class="open"><g class="eye"><ellipse cx="118" cy="118" rx="14" ry="17" fill="#141f55"/><circle cx="123" cy="111" r="5.5" fill="#fff"/><circle cx="113" cy="125" r="3" fill="#fff"/></g><g class="eye"><ellipse cx="202" cy="118" rx="14" ry="17" fill="#141f55"/><circle cx="207" cy="111" r="5.5" fill="#fff"/><circle cx="197" cy="125" r="3" fill="#fff"/></g></g>
+<path class="arc up" d="M104 122Q118 102 132 122M188 122Q202 102 216 122"/><path class="arc down" d="M104 116Q118 130 132 116M188 116Q202 130 216 116"/>
+<ellipse cx="90" cy="140" rx="14" ry="8" fill="#ffb3c0"/><ellipse cx="230" cy="140" rx="14" ry="8" fill="#ffb3c0"/>
+<path d="M152 130h16q2 0 1 2l-7 8q-2 2-4 0l-7-8q-1-2 1-2z" fill="#d62f4c"/>
+<path d="M144 144Q152 154 160 143Q168 154 176 144" fill="none" stroke="#141f55" stroke-width="4" stroke-linecap="round"/>
+<path d="M66 122 34 114M66 136 32 138M254 122 286 114M254 136 288 138" stroke="#f3f6ff" stroke-width="3.5" stroke-linecap="round"/>
+<g id="toast"><path d="M259 104V158" stroke="#8c9bd0" stroke-width="5"/><path d="M225 64H293L259 105Z" fill="#f3f6ff" fill-opacity=".92"/><path id="sip" d="M233.500 74H284.500L259 104.500Z" fill="#ffc13d"/><path d="M225 64H293L259 105Z" fill="none" stroke="#8c9bd0" stroke-width="3.500" stroke-linejoin="round"/><use href="#fl" transform="translate(229 62) scale(.85)"/>
+<path d="M238 200V138Q238 119 259 119Q280 119 280 138V200Z" fill="#fff" stroke="#b9c6ef" stroke-width="3"/><path d="M240 131H255M240 141H255" stroke="#8c9bd0" stroke-width="3.500" stroke-linecap="round"/></g>
+</g></svg>
+<svg id="paws" viewBox="0 0 320 184" aria-hidden="true"><g id="pw"><path d="M44 158Q44 144 66 144Q88 144 88 158V176Q88 194 66 194Q44 194 44 176Z" fill="#fff"/><path d="M45 180Q50 194 66 194Q82 194 87 180Q78 188 66 188Q54 188 45 180Z" fill="#c9d4f5"/><path d="M59 178V188M73 178V188" stroke="#8c9bd0" stroke-width="3.5" stroke-linecap="round"/></g></svg>
+<button id="glass" aria-label="Bốc câu hỏi khác"><span id="liq"><svg class="fish" style="left:5%;bottom:44px;transform:rotate(-14deg)" viewBox="0 0 100 50"><path id="fs" d="M2 25C16 2 50 0 70 20L96 4Q90 25 96 46L70 30C50 50 16 48 2 25Z"/></svg><svg class="fish" style="right:5%;top:22px;transform:rotate(16deg)" viewBox="0 0 100 50"><use href="#fs"/></svg></span><span id="base">Tết Đinh Mùi 2027</span>
+<span id="txt" aria-live="polite"><span id="cat"></span><span id="q">Bấm nút để bốc câu đầu tiên</span></span></button>
+</div>
+<button id="go"><svg viewBox="293 97 42 60" aria-hidden="true"><use href="#env"/></svg><span id="gt">Bốc lì xì câu hỏi</span></button>
+<div class="row"><button id="back">Câu trước</button><span id="left"></span><button id="reset">Rót ly mới</button></div>
+<p class="tip" id="tip">Chưa sẵn sàng thì cứ bốc câu khác. Nghe nhau trước, khuyên sau.</p>
+</main>
+<style>
+#all{background:var(--deep);padding:36px 16px 56px}
+#all>div{max-width:1080px;margin:auto}
+#all h2{font-size:32px}
+#all p{margin:8px 0 0}
+#list{columns:2 320px;column-gap:40px}
+#list section{break-inside:avoid;padding-top:26px}
+#list h3{margin:0 0 4px;font-size:19px;color:var(--pink)}
+#list button{display:block;width:100%;text-align:left;padding:10px 0;border-bottom:1px solid #ffffff24}
+#list .used{color:#a9b6e6;text-decoration:line-through}
+</style>
+<section id="all"><div><h2>Cả 118 câu</h2><p>Chạm vào một câu để đưa lên ly. Câu đã hỏi được gạch đi.</p><div id="list"></div></div></section>
+<script>
+{
+const D={
+"Các mối quan hệ và tình yêu": [
+"Trong những người từng bước qua cuộc đời bạn, ai là người để lại ảnh hưởng lớn nhất?",
+"Bạn có đang giữ liên lạc với một người mà thực ra bạn muốn quên không?",
+"Có người nào bạn từng rất thân nhưng bây giờ gặp lại cũng chẳng biết nói gì không?",
+"Bạn có tin rằng hai người có thể chỉ là bạn bè sau khi từng có tình cảm với nhau không?",
+"Có mối quan hệ nào bạn tiếc vì đã không cố gắng thêm một chút không?",
+"Bạn thường là người chủ động kết nối hay chờ người khác tìm đến?",
+"Bạn đã từng đánh mất một người bạn chỉ vì một hiểu lầm chưa?",
+"Bạn có đang nhớ một người nhưng nhất quyết không liên lạc không?",
+"Bạn nghĩ điều gì khiến một mối quan hệ có thể kéo dài nhiều năm?",
+"Bạn có thể tha thứ cho sự phản bội trong tình bạn không?",
+"Bạn đã từng ghen tị với một mối quan hệ của người khác chưa?",
+"Trong tình bạn, điều gì khiến bạn thất vọng nhất?",
+"Bạn có nghĩ rằng có những người chỉ xuất hiện trong cuộc đời chúng ta đúng một giai đoạn?",
+"Bạn đã từng nói dối một người thân thiết để tránh làm họ tổn thương chưa?",
+"Bạn có dễ dàng kết bạn với người mới không?",
+"Có ai mà bạn muốn gặp lại nhưng chưa có cơ hội không?",
+"Bạn nghĩ mình là người bạn như thế nào trong mắt những người thân thiết?",
+"Bạn có từng cảm thấy mình là người cố gắng nhiều hơn trong một mối quan hệ?",
+"Bạn có thể duy trì tình bạn với người yêu cũ của bạn thân không?",
+"Ai là người bạn có thể gọi lúc 3 giờ sáng mà không cần giải thích?",
+"Bạn từng có một mối quan hệ mà đến tận bây giờ vẫn không hiểu nó là gì chưa?",
+"Bạn có tin vào duyên nợ giữa người với người không?",
+"Nếu được nói một điều với một người đã rời khỏi cuộc đời bạn, bạn sẽ nói gì?",
+"Điều gì khiến bạn quyết định ngừng một mối quan hệ?",
+"Bạn thích những mối quan hệ an toàn hay những mối quan hệ đem lại nhiều cảm xúc?",
+"Bạn có đang có một mối quan hệ mà bạn chưa biết nên gọi tên nó như thế nào không?",
+"Bạn thích yêu một người giống mình hay hoàn toàn trái ngược mình?",
+"3 từ khoá ngắn để chia sẻ về gout bạn trai/bạn gái của bạn.",
+"Bạn tin vào tình yêu sét đánh hay tình yêu cần thời gian vun đắp?",
+"Bạn thích được theo đuổi hay là người chủ động theo đuổi?",
+"Bạn chọn một người khiến mình rung động hay một người khiến mình cảm thấy an toàn?",
+"Theo bạn, điều gì quan trọng nhất để duy trì một tình yêu lâu dài?",
+"Bạn có tin rằng mỗi người chỉ có một tình yêu đích thực trong đời không?",
+"Bạn nghĩ tình yêu có thể tồn tại mà không cần sự hấp dẫn thể xác không?",
+"Bạn có chấp nhận một người yêu có quá nhiều bạn khác giới thân thiết không?",
+"Bạn thích một người lãng mạn hay một người thực tế?",
+"Bạn nghĩ trong tình yêu nên công bằng 50/50 hay ai có nhiều hơn thì cho nhiều hơn?",
+"Bạn có thể yêu một người mà bạn không thực sự ngưỡng mộ không?",
+"Theo bạn, tình yêu cần nhiều cảm xúc hay nhiều lý trí hơn?",
+"Bạn có tin rằng đúng người có thể khiến mình trở thành phiên bản tốt hơn không?",
+"Bạn nghĩ tình yêu có cần sự hy sinh không? Đâu là giới hạn?",
+"Bạn muốn có một tình yêu bình yên đến cuối đời hay trải qua nhiều tình yêu đáng nhớ?",
+"Có người nào bạn từng nghĩ sẽ kết hôn cùng nhưng cuối cùng không thể đi đến cuối cùng không?",
+"Bạn đã từng mất bao lâu để quên một người?",
+"Bạn có thể chờ một người bao lâu nếu biết họ cũng có tình cảm với mình?",
+"Bạn có từng giả vờ không quan tâm một người trong khi thực sự rất thích họ không?",
+"Bạn sẽ chọn một người yêu rất tốt nhưng không có cảm xúc hay một người khiến bạn rung động nhưng không ổn định?",
+"Theo bạn, có điều gì tuyệt đối không nên thỏa hiệp trong tình yêu?",
+"Bạn nghĩ hôn nhân cần tình yêu hay sự phù hợp nhiều hơn?",
+"Bạn có thể chấp nhận một cuộc hôn nhân không còn nhiều cảm xúc lãng mạn nhưng vẫn có sự tôn trọng?",
+"Nếu phải chọn giữa một tình yêu đẹp nhưng không có tương lai và một mối quan hệ phù hợp để kết hôn, bạn chọn gì?",
+"Nếu phải mô tả người ngồi bên trái bằng 3 từ, bạn sẽ chọn từ nào?",
+"Nếu mở một công ty cùng một người trong bàn, bạn sẽ chọn ai?",
+"Bạn có kỷ niệm nào với một người trong bàn mà đến giờ vẫn nhớ?",
+"Ai trong bàn có gu tình yêu thú vị nhất theo quan sát của bạn?"
+],
+"Cuộc đời và sự nghiệp": [
+"Bạn nghĩ hạnh phúc là trạng thái hay là một hành trình?",
+"Bạn có tin rằng mọi chuyện xảy ra đều có lý do không?",
+"Điều gì khiến bạn cảm thấy mình đang thực sự sống?",
+"Bạn sợ già đi hay sợ chưa làm được những điều mình muốn trước khi già?",
+"Bạn nghĩ con người có thể thay đổi hoàn toàn bản chất của mình không?",
+"Nếu được biết trước một điều về tương lai, bạn muốn biết điều gì?",
+"Bạn nghĩ may mắn hay năng lực quyết định nhiều hơn đến thành công?",
+"Bạn có tin vào số phận không?",
+"Nếu cuộc đời là một trò chơi, bạn nghĩ mình đang ở màn chơi nào?",
+"Bạn muốn có một cuộc đời bình yên hay một cuộc đời đáng nhớ?",
+"Theo bạn, điều gì đáng tiếc nhất khi nhìn lại cuộc đời?",
+"Bạn có đang sống cuộc đời mình mong muốn hay cuộc đời người khác kỳ vọng?",
+"Bạn nghĩ con người cần bao nhiêu tiền để thực sự cảm thấy đủ?",
+"Bạn có thể sống hạnh phúc mà không cần được người khác công nhận không?",
+"Điều gì bạn từng rất coi trọng nhưng bây giờ không còn quan tâm nữa?",
+"Bạn nghĩ trưởng thành là khi biết thêm nhiều điều hay khi chấp nhận rằng mình không biết nhiều?",
+"Bạn có nghĩ rằng đôi khi từ bỏ cũng là một dạng dũng cảm?",
+"Nếu chỉ còn một năm để sống, bạn sẽ thay đổi điều gì đầu tiên?",
+"Bạn muốn người khác nhớ đến mình như thế nào?",
+"Bạn nghĩ điều gì khó tìm nhất trong cuộc sống hiện đại?",
+"Bạn có sẵn sàng bắt đầu lại từ con số 0 ở tuổi 40 không?",
+"Bạn có từng muốn nghỉ việc và biến mất khỏi thế giới công việc một thời gian chưa?",
+"Bạn muốn được nhớ đến như một người thành công hay một người hạnh phúc?",
+"Bạn có đang theo đuổi một mục tiêu mà chưa từng kể với ai không?",
+"Nếu ngày mai không còn phải lo về tài chính, bạn có tiếp tục làm công việc hiện tại không?",
+"Bạn đã từng ở lại một công việc chỉ vì thu nhập dù bản thân không còn hứng thú chưa?",
+"Nếu được lựa chọn, bạn muốn trở thành một người cực kỳ giỏi chuyên môn hay một người có khả năng lãnh đạo xuất sắc?",
+"Bạn có từng cảm thấy đồng nghiệp hoặc bạn bè cùng trang lứa đang phát triển nhanh hơn mình không?",
+"Bạn sẵn sàng đánh đổi bao nhiêu năm thanh xuân để đạt được thành công trong sự nghiệp?",
+"Nếu phải chọn giữa một công việc lương cao nhưng áp lực và một công việc lương vừa phải nhưng có nhiều tự do, bạn chọn gì?",
+"Có quyết định nghề nghiệp nào bạn từng đưa ra mà đến giờ vẫn tự hỏi liệu mình có chọn sai không?",
+"Bạn muốn được đồng nghiệp nhớ đến vì năng lực, cá tính hay tầm ảnh hưởng?",
+"Nếu được làm việc cùng một người bất kỳ trong bàn này, bạn sẽ chọn ai và muốn cùng họ làm gì?"
+],
+"Cơ hội và khí vận": [
+"Chỉ định một người trong bàn nâng ly và nói một điều họ mong muốn đạt được trong năm mới.",
+"Chọn một người hát một bài hát mà họ thuộc lòng nhất. Không hát thì thực hiện một thử thách thay thế.",
+"Chọn một người kể về lần họ gặp may nhất trong đời.",
+"Chỉ định một người đứng dậy nhảy một điệu nhảy bất kỳ trong 15 giây.",
+"Rút được câu hỏi này, bạn phải uống với bạn khác giới cùng bàn 1 ly.",
+"Chọn 1 bài hát mà bạn thấy phù hợp nhất với những người bạn đang ngồi.",
+"Bắt chước giọng nói hoặc cách nói chuyện/cách hát của một người nổi tiếng.",
+"Mọi người đều phải uống 1 ly, trừ bạn.",
+"Ai có trang phục màu đỏ, trắng thì phải uống 1 chén.",
+"Kể về lần hẹn hò tệ nhất.",
+"Mọi người không cần phải uống, bạn thì phải uống 1 ly."
+],
+"Ước nguyện cho năm mới": [
+"Nếu gửi một lời chúc riêng cho người ngồi bên phải, bạn sẽ nói gì?",
+"Bạn muốn người ngồi đối diện đạt được điều gì nhất trong năm tới?",
+"Nếu có thể gửi một thông điệp cho tất cả mọi người trong bàn, bạn muốn nói gì?",
+"Bạn nghĩ người bên cạnh cần thay đổi điều gì để hạnh phúc hơn?",
+"Bạn muốn cảm ơn ai trong bàn vì đã xuất hiện trong cuộc sống của bạn?",
+"Bạn mong người ngồi cạnh mình sẽ dũng cảm thực hiện điều gì trong năm mới?",
+"Nếu được tặng một món quà tinh thần cho người đối diện, bạn sẽ tặng điều gì?",
+"Bạn muốn nhắn nhủ điều gì với một người đang cảm thấy mất phương hướng?",
+"Bạn mong người bên trái sẽ gặp được điều gì mà họ đã chờ đợi từ lâu?",
+"Hãy nói một điều mà bạn thực sự ngưỡng mộ ở người ngồi đối diện.",
+"Nếu được gửi một câu nói để người bên cạnh nhớ trong cả năm tới, bạn sẽ chọn câu nào?",
+"Bạn muốn người ngồi cạnh mình bớt lo lắng về điều gì?",
+"Nếu có thể giúp một người trong bàn thực hiện một ước mơ, bạn sẽ chọn ai và giúp họ điều gì?",
+"Bạn muốn chúc ai trong bàn có một năm tình duyên rực rỡ nhất?",
+"Bạn muốn gửi một lời động viên đến người mà bạn nghĩ đang cố gắng rất nhiều?",
+"Bạn mong ai trong bàn sẽ có một bước ngoặt lớn trong sự nghiệp?",
+"Nếu phải đặt một cái tên cho năm mới của người ngồi đối diện, bạn sẽ đặt tên gì?",
+"Bạn muốn người bên cạnh giữ lại điều gì và buông bỏ điều gì trong năm mới?",
+"Hãy nói một lời chúc mà bạn nghĩ người ngồi cạnh chưa từng được nghe."
+]
+};
+const S={"Các mối quan hệ và tình yêu":"Tình cảm","Cuộc đời và sự nghiệp":"Cuộc đời","Cơ hội và khí vận":"Khí vận","Ước nguyện cho năm mới":"Ước nguyện"},LUCK="Cơ hội và khí vận",T=["Chưa sẵn sàng thì cứ bốc câu khác. Nghe nhau trước, khuyên sau.","Luật chơi: làm thử thách hoặc bỏ qua. Bỏ qua thì chịu một hình phạt vui do cả bàn thống nhất. Không bắt buộc đồ có cồn, thay bằng mocktail, nước hoặc thử thách khác đều được."];
+const $=i=>document.getElementById(i),C=Object.keys(D),Q=C.flatMap(c=>D[c].map(t=>({c,t}))),K="cocktail-118-tet";
+let s={h:[],f:""};
+try{const o=JSON.parse(localStorage.getItem(K));if(o&&Array.isArray(o.h))s={h:o.h.filter(i=>Q[i]),f:C.includes(o.f)?o.f:""}}catch(e){}
+$("cats").innerHTML=["",...C].map(c=>`<button data-c="${c}">${S[c]||c||"Tất cả"}</button>`).join("");
+$("list").innerHTML=C.map(c=>`<section><h3>${c}</h3>${Q.map((q,i)=>q.c===c?`<button data-i="${i}">${q.t.replace(/&/g,"&amp;").replace(/</g,"&lt;")}</button>`:"").join("")}</section>`).join("");
+const pool=()=>Q.map((q,i)=>i).filter(i=>!s.f||Q[i].c===s.f);
+const rest=()=>pool().filter(i=>!s.h.includes(i));
+function draw(){
+ const p=pool().length,r=rest().length,l=s.h.at(-1);
+ $("cat").textContent=l==null?"":Q[l].c;
+ $("q").textContent=l==null?"Bấm nút để bốc câu đầu tiên":Q[l].t;
+ $("q").className=l!=null&&Q[l].t.length>85?"long":"";
+ $("tip").textContent=T[+(l==null?s.f===LUCK:Q[l].c===LUCK)];
+ $("liq").style.height=8+80*r/p+"%";
+ $("left").textContent=r?`Còn ${r} câu`:"Cạn ly!";
+ $("gt").textContent=r?"Bốc lì xì câu hỏi":"Hết câu, rót ly mới";
+ $("stage").classList.toggle("sleep",!r);
+ $("back").disabled=s.h.length<2;
+ for(const b of $("cats").children)b.setAttribute("aria-pressed",b.dataset.c===s.f);
+ for(const b of $("list").querySelectorAll("button"))b.className=s.h.includes(+b.dataset.i)?"used":"";
+ try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}
+}
+let jt;function shake(){const g=$("stage");g.classList.remove("joy");void g.offsetWidth;g.classList.add("joy");clearTimeout(jt);jt=setTimeout(()=>g.classList.remove("joy"),1100)}
+function refill(){const p=pool();s.h=s.h.filter(i=>!p.includes(i))}
+function next(){
+ const last=s.h.at(-1);
+ if(!rest().length)refill();
+ let r=rest();if(r.length>1)r=r.filter(i=>i!==last);
+ s.h.push(r[Math.floor(Math.random()*r.length)]);shake();draw();
+}
+$("go").onclick=$("glass").onclick=next;
+$("cat1").onclick=shake;
+$("back").onclick=()=>{s.h.pop();draw()};
+$("reset").onclick=()=>{s.h=[];shake();draw()};
+$("cats").onclick=e=>{const b=e.target.closest("button");if(b){s.f=b.dataset.c;draw()}};
+$("list").onclick=e=>{const b=e.target.closest("button");if(!b)return;const i=+b.dataset.i;s.h=s.h.filter(x=>x!==i);s.h.push(i);draw();$("stage").scrollIntoView({block:"center"})};
+{let x=7;const R=()=>(x=x*16807%2147483647)/2147483647;let h="";for(let i=0;i<110;i++){const b=i<70,u=R(),X=b?u*100:R()*100,Y=b?92-u*84+(R()-.5)*26:R()*100;h+=`<circle cx="${X.toFixed(1)}%" cy="${Y.toFixed(1)}%" r="${(.7+R()*1.7).toFixed(1)}" fill="${i%9?"#fff":"#ffc9d3"}" opacity="${(.45+R()*.5).toFixed(2)}"/>`}$("stars").innerHTML=h;
+ $("petals").innerHTML=Array.from({length:14},()=>{const d=9+R()*8;return `<i class="pt" style="left:${(R()*96).toFixed(1)}%;animation-duration:${d.toFixed(1)}s;animation-delay:-${(R()*d).toFixed(1)}s"></i>`}).join("")}
+function tet(){const n=new Date(),d=Math.round((Date.UTC(2027,1,6)-Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+ $("base").textContent=d>1?`Còn ${d} ngày đến Tết Đinh Mùi`:d===1?"Mai là mùng 1 Tết Đinh Mùi":d>-10?"Chúc mừng năm mới Đinh Mùi":"Đinh Mùi 2027"}
+tet();document.addEventListener("visibilitychange",tet);
+draw();
+}
+</script></body></html>
